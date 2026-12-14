@@ -40,6 +40,8 @@ Cross-plan decisions live in `docs/adr/` (convention: `docs/adr/README.md`). Thi
 
 ## Build and Test
 
+`tools/verify.sh` is the whole gate: it fails until the project's first real checks replace its last two lines, and every later check is added to it. `.agent-merge.json` opts the project in to merging into `develop` without asking, through `~/.claude/skills/codex-review/merge.py`, which runs that script on each merged result. Delete `.agent-merge.json` if pushing `develop` deploys or publishes anything.
+
 <!-- List the commands to build, test, lint, and format. Show expected output for a clean run. -->
 
 ## Code Style
