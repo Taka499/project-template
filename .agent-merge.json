@@ -1,1 +1,1 @@
-{"verify": ["sh", "tools/verify.sh"], "ask": []}
+{"verify": ["sh", "tools/verify.sh"], "ask": ["tools/verify.sh"]}
